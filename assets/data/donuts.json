@@ -1,0 +1,173 @@
+[
+  {
+    "id": 1,
+    "title": "Matcha Bloom",
+    "price": 4.50,
+    "description": "Soft donut with matcha glaze and cream filling.",
+    "image": "assets/images/matcha.png",
+    "category": "donuts",
+    "rating": 4.7
+  },
+  {
+    "id": 2,
+    "title": "Classic Sparkle",
+    "price": 3.75,
+    "description": "Classic glazed donut sprinkled with sugar sparkle.",
+    "image": "assets/images/classic sparkle.png",
+    "category": "donuts",
+    "rating": 4.3
+  },
+  {
+    "id": 3,
+    "title": "Caramel Crunch",
+    "price": 5.20,
+    "description": "Crispy donut topped with caramel glaze and crunchy topping.",
+    "image": "assets/images/caramel crunch.png",
+    "category": "donuts",
+    "rating": 4.8
+  },
+  {
+    "id": 4,
+    "title": "Lavender Haze",
+    "price": 5.50,
+    "description": "Fluffy donut infused with lavender glaze.",
+    "image": "assets/images/lavander haze.png",
+    "category": "donuts",
+    "rating": 4.6
+  },
+  {
+    "id": 5,
+    "title": "Iced Coffee",
+    "price": 4.80,
+    "description": "Chilled coffee served with ice cubes and milk.",
+    "image": "assets/images/iceCoffe.png",
+    "category": "coffee",
+    "rating": 4.5
+  },
+  {
+    "id": 6,
+    "title": "Classic Glazed",
+    "price": 3.95,
+    "description": "Simple classic glazed donut with sweet finish.",
+    "image": "assets/images/classic glazed.png",
+    "category": "donuts",
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "title": "Hazelnut Choco",
+    "price": 5.75,
+    "description": "Donut filled with chocolate cream and hazelnut topping.",
+    "image": "assets/images/hazelnut choco.png",
+    "category": "donuts",
+    "rating": 4.9
+  },
+  {
+    "id": 8,
+    "title": "Pistachio Dream",
+    "price": 5.40,
+    "description": "Creamy pistachio glazed donut with crunchy topping.",
+    "image": "assets/images/pistachio cream.png",
+    "category": "donuts",
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "title": "Emerald Cream",
+    "price": 5.25,
+    "description": "Rich cream-filled donut with light green matcha glaze.",
+    "image": "assets/images/EMERLAND CREAM.png",
+    "category": "donuts",
+    "rating": 4.8
+  },
+  {
+    "id": 10,
+    "title": "Lemon Meringue",
+    "price": 5.10,
+    "description": "Zesty lemon donut topped with soft meringue.",
+    "image": "assets/images/lemon donut.png",
+    "category": "donuts",
+    "rating": 4.6
+  },
+  {
+    "id": 11,
+    "title": "Midnight Cocoa",
+    "price": 5.80,
+    "description": "Chocolate-filled donut with dark cocoa dusting.",
+    "image": "assets/images/classic choco.png",
+    "category": "donuts",
+    "rating": 4.9
+  },
+  {
+    "id": 12,
+    "title": "Strawberry Dream",
+    "price": 4.95,
+    "description": "Sweet donut topped with strawberry glaze and fresh slices.",
+    "image": "assets/images/strawberry dream.png",
+    "category": "donuts",
+    "rating": 4.7
+  },
+  {
+    "id": 13,
+    "title": "Random Box",
+    "price": 15.00,
+    "description": "Assorted selection of donuts in a special gift box.",
+    "image": "assets/images/random box.png",
+    "category": "deals",
+    "rating": 4.8
+  },
+  {
+    "id": 14,
+    "title": "Customize your Box",
+    "price": 18.50,
+    "description": "Build your own donut box with your favorite flavors.",
+    "image": "assets/images/Variety box of donuts.png",
+    "category": "deals",
+    "rating": 4.9
+  },
+  {
+    "id": 15,
+    "title": "Velvet Latte",
+    "price": 5.50,
+    "description": "Double espresso with silky micro-foam and vanilla hint.",
+    "image": "assets/images/Latte.png",
+    "category": "coffee",
+    "rating": 4.7
+  },
+  {
+    "id": 16,
+    "title": "Classic Cappuccino",
+    "price": 5.20,
+    "description": "Balanced espresso, steamed milk, and airy foam.",
+    "image": "assets/images/Cappuccino.png",
+    "category": "coffee",
+    "rating": 4.6
+  },
+  {
+    "id": 17,
+    "title": "Midnight Cold Brew",
+    "price": 6.00,
+    "description": "Slow-steeped coffee for smooth, chocolatey flavor.",
+    "image": "assets/images/Cold Brew.png",
+    "category": "coffee",
+    "rating": 4.8
+  },
+  {
+    "id": 18,
+    "title": "Iced Caramel Latte",
+    "price": 5.60,
+    "description": "Cold latte with caramel drizzle and milk foam.",
+    "image": "assets/images/iced caramel latte.png",
+    "category": "coffee",
+    "rating": 4.7
+  },
+  {
+    "id": 19,
+    "title": "Golden Flat",
+    "price": 5.25,
+    "description": "Velvety flat white coffee with rich ristretto shots.",
+    "image": "assets/images/Latte.png",
+    "category": "coffee",
+    "rating": 4.5
+  }
+]
